@@ -1,0 +1,12 @@
+{
+  "name": "smart-dom-mcp",
+  "version": "0.1.0",
+  "description": "Token-efficient browser automation MCP server with filtered DOM",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": "src/index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "playwright": "^1.52.0"
+  }
+}
